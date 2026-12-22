@@ -153,9 +153,7 @@ Security:
 # $ git activity --graph
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/SaurabhSinghRbz/SaurabhSinghRbz/output/activity-graph.svg&theme=github-dark&hide_border=true"/>
-
+  <img src="https://raw.githubusercontent.com/SaurabhSinghRbz/SaurabhSinghRbz/output/activity-graph.svg" />
 </div>
 
 ---
