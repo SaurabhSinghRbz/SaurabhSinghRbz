@@ -154,7 +154,7 @@ Security:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SaurabhSinghRbz&theme=github-dark&hide_border=true"/>
+<img src="https://raw.githubusercontent.com/SaurabhSinghRbz/SaurabhSinghRbz/output/activity-graph.svg&theme=github-dark&hide_border=true"/>
 
 </div>
 
