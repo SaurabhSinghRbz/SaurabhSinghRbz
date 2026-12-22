@@ -20,7 +20,7 @@ jobs:
         uses: maurodesouza/github-readme-activity-graph-action@v1
         with:
           username: SaurabhSinghRbz
-          options: theme=github&hide_border=true&area=true
+          options: "bg_color=00000000&color=8B949E&line=58A6FF&point=58A6FF&area_color=58A6FF&area=true&hide_border=true&title_color=58A6FF"
           output_path: dist/activity-graph.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
